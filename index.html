@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image Preview</title>
+  <style>
+    #image {
+      background-color: #eee;
+      width: 400px;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #ccc;
+      background-size: cover;
+      background-position: center;
+      font-family: Arial, sans-serif;
+    }
+    .preview {
+      width: 100px;
+      margin: 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="image">Hover over an image below to display here.</div>
+
+  <img class="preview" src="./images/photo-1575936123452-b67c3203c357.jpg" alt="Red Image" 
+       onmouseover="upDate(this)" onmouseout="undo()">
+  <img class="preview" src="./images/best-free-travel-images-main-image-hd-op.webp" alt="Green Image" 
+       onmouseover="upDate(this)" onmouseout="undo()">
+  <img class="preview" src="./images/images2.jpg" alt="Blue Image" 
+       onmouseover="upDate(this)" onmouseout="undo()">
+
+  <script src="script.js"></script>
+</body>
+</html>
